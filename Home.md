@@ -1,5 +1,3 @@
-(We are still in the process of updating our wiki, if you'd like to contribute, please head on over to [Discord](https://discord.gg/solodevelopment-797525908378353674) or DM one of the mods)
-
 ## Game Engines and Frameworks
 
 #### Engines
